@@ -1,0 +1,5 @@
+{
+    "cmake.environment": {
+        "IDF_PATH": "~/.espressif/v6.0.2/esp-idf"
+    },
+}
